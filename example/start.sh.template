@@ -1,0 +1,1 @@
+LANG=zh_CN.UTF8 /usr/lib/jvm/java-{VERSION}-openjdk-amd64/bin/java -javaagent:authlib-injector-1.2.8.jar=https://skin.mualliance.ltd/api/union/yggdrasil @user_jvm_args.txt {SERVERJAR} nogui

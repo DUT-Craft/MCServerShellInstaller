@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+
+# Generated servers and local data
+vanilla-[0-9]*/
+forge-[0-9]*/
+fabric-[0-9]*/
+neoforge-[0-9]*/
+paper-[0-9]*/
+world/
+mods/
+config/
+server.properties
+/user_jvm_args.txt
+/authlib-injector*.jar
+/start.sh
+/start.sh.template
+/run.sh
